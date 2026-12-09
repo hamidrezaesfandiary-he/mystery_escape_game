@@ -1,6 +1,8 @@
 # Mystery Escape Game
 
-A simple text-based mystery escape game written in Python.
+## Description
+
+Mystery Escape Game is a simple text-based adventure game written in Python. The player is trapped in a locked room and must explore the room, find a hidden key, and escape.
 
 ## Feature
 
