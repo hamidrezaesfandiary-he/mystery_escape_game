@@ -11,6 +11,8 @@ A simple text-based mystery escape game written in Python.
 5. Use the hint only once.
 6. Handle invalid player inputs.
 7. Escape the room after finding the key.
+8. Earn points by finding the key and escaping the room.
+9. View your final score at the end of the game.
 
 
 ## How to Run
